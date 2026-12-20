@@ -1,6 +1,6 @@
 {
 	"name": "ember",
-	"version": "1.5.3",
+	"version": "1.6.0",
 	"description": "Visualize note activity through a dynamic heat system where notes glow with frequent access and cool over time.",
 	"main": "main.js",
 	"type": "module",
