@@ -16,7 +16,6 @@ export class DataStore {
 	private plugin: Plugin;
 	private settings: EmberSettings;
 	private heatManager: HeatManager;
-	private dataFilePath: string;
 	private isDirty = false;
 	private saveTimeout: number | null = null;
 	private readonly SAVE_DEBOUNCE_MS = 5000; // 5 seconds
@@ -26,7 +25,6 @@ export class DataStore {
 		this.plugin = plugin;
 		this.settings = settings;
 		this.heatManager = heatManager;
-		this.dataFilePath = 'heat-data.json';
 	}
 
 	/**
