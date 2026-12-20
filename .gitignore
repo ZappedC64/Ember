@@ -30,7 +30,6 @@ yarn-error.log*
 data.json
 
 # Ember-specific user data files
-heat-data.json
 heat-snapshots.json
 *.backup.json
 
